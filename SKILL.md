@@ -14,7 +14,7 @@ description: >
   Agent 发布影响评估、Harness 架构解读、插件生态影响.
 description_zh: Agent 运行时影响研究
 description_en: Agent Runtime Impact Research
-version: "1.0.5"
+version: "1.0.6"
 agent_created: true
 not_for:
   - Release news rewrites or short announcement summaries
@@ -44,7 +44,7 @@ Do not use it for a short product summary, a pure tutorial, or a release-news re
 7. **[LLM]** Analyze impacts in layers per `references/impact-layers.md`: model economics, evaluation, runtime/platform competition, Skills and plugins, agent/subagent design, enterprise security/governance, and local/private deployment.
 8. **[LLM]** For a named product, map the impact to user-visible platform layers: model routing, connectors, skills, agents, task orchestration, memory, approvals, auditability, artifacts, and ecosystem distribution. Do not infer private implementation details that are not available to the user.
 9. **[LLM]** State what changes immediately, what may change over 6–18 months, and what remains uncertain. Include a counterargument and failure modes: preview instability, plugin dependency conflicts, supply-chain risk, log privacy, replay not equaling correctness, and model/runtime confounding.
-10. **[LLM]** Deliver judgment first, then architecture, evidence table, ecosystem implications, product-specific implications, and source register. Mark speculative claims as judgment or hypothesis.
+10. **[LLM]** Deliver judgment first, then architecture, evidence table, layered impact analysis, platform comparisons, named-product implications, counterarguments and failure modes, and source register — matching all eight sections of the Output Format. Mark speculative claims as judgment or hypothesis.
 
 ## Hard Rules
 
